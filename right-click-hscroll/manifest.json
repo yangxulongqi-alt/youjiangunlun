@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "右键滚轮横向滚动",
+  "version": "1.0",
+  "description": "长按鼠标右键并滚动滚轮，实现区域横向滚动",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}
